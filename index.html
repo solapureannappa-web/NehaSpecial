@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Neha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe1ed, #f8c9e0, #e8d7ff);
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: #873b65;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 35px 15px;
+    max-width: 650px;
+    margin: auto;
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 48px);
+    color: #d63384;
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+button {
+    background: #e84393;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 25px;
+    margin: 12px 5px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #d66b9c55;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    background: #c72d78;
+}
+
+.card {
+    background: #ffffffbd;
+    border-radius: 25px;
+    padding: 25px 15px;
+    margin: 25px 0;
+    box-shadow: 0 10px 30px #a84f7925;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Birthday Cake */
+
+.cake-area {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    margin: 30px auto;
+}
+
+.cake {
+    position: relative;
+    width: 250px;
+    height: 155px;
+    transition: .7s;
+}
+
+.plate {
+    position: absolute;
+    width: 290px;
+    height: 17px;
+    background: #fff;
+    border-radius: 50%;
+    bottom: -10px;
+    left: -20px;
+    box-shadow: 0 5px 10px #0002;
+}
+
+.layer {
+    position: absolute;
+    width: 250px;
+    height: 75px;
+    bottom: 0;
+    background: linear-gradient(#f48bb5, #dc5f91);
+    border-radius: 12px 12px 20px 20px;
+    box-shadow: inset 0 -8px #c7477c;
+}
+
+.frosting {
+    position: absolute;
+    width: 250px;
+    height: 48px;
+    bottom: 55px;
+    background: #fff0f5;
+    border-radius: 50% 50% 12px 12px;
+    box-shadow: inset 0 -7px #f7b5d0;
+}
+
+.frosting::after {
+    content: "♥  ♥  ♥  ♥  ♥";
+    position: absolute;
+    top: 14px;
+    width: 100%;
+    color: #e84393;
+    font-size: 18px;
+}
+
+.candles {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 24px;
+}
+
+.candle {
+    height: 60px;
+    width: 12px;
+    background: repeating-linear-gradient(
+        45deg, #fff, #fff 5px, #f48fb1 5px, #f48fb1 10px
+    );
+    border-radius: 4px;
+    position: relative;
+}
+
+.flame {
+    position: absolute;
+    width: 15px;
+    height: 23px;
+    background: radial-gradient(#fff6a5, #ff9f43, #ff5722);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    top: -25px;
+    left: -2px;
+    animation: flicker .5s infinite alternate;
+    box-shadow: 0 0 15px #ff9d36;
+}
+
+@keyframes flicker {
+    from { transform: rotate(-45deg) scale(1); }
+    to { transform: rotate(-45deg) scale(.8); }
+}
+
+.blown .flame {
+    display: none;
+}
+
+.cut .cake {
+    transform: rotate(-5deg) translateX(-15px);
+}
+
+.slice {
+    display: none;
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    bottom: 5px;
+    right: 5px;
+    background: linear-gradient(135deg, #fff0f5 20%, #e879a6 21%);
+    border: 3px solid white;
+    clip-path: polygon(0 0, 100% 30%, 100% 100%, 0 100%);
+    transform: translateX(80px) rotate(12deg);
+}
+
+.cut .slice {
+    display: block;
+    animation: sliceMove 1s forwards;
+}
+
+@keyframes sliceMove {
+    to { transform: translateX(45px) rotate(12deg); }
+}
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 14px;
+    animation: fall 3s linear forwards;
+    z-index: 99;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 14px;
+    color: #9b5479;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section id="welcome" class="card">
+        <div style="font-size:55px">🎁💗🎀</div>
+        <h1>Happy Birthday Neha!</h1>
+
+        <p>
+            Hey Neha! 😁<br>
+            Today is your special day!
+            I've prepared a little surprise for you.
+        </p>
+
+        <p>Ready, birthday girl? 🥳</p>
+
+        <button onclick="openGift()">
+            Open Your Surprise 🎁
+        </button>
+    </section>
+
+    <section id="birthday" class="hidden">
+
+        <h1>Happy Birthday Neha! 🎂</h1>
+        <p>
+            To my favourite pagal partner 😂❤️
+        </p>
+
+        <div class="card">
+
+            <h2>🎂 Your Birthday Cake 🎂</h2>
+
+            <p>First, close your eyes and make a wish! ✨</p>
+
+            <div class="cake-area" id="cakeArea">
+
+                <div class="cake" id="cake">
+
+                    <div class="layer"></div>
+                    <div class="frosting"></div>
+
+                    <div class="candles" id="candles">
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+                    </div>
+
+                    <div class="plate"></div>
+                </div>
+
+                <div class="slice"></div>
+
+            </div>
+
+            <button id="blowButton" onclick="blowCandles()">
+                💨 Blow the Candles
+            </button>
+
+            <button id="cutButton" class="hidden" onclick="cutCake()">
+                🔪 Cut Your Birthday Cake
+            </button>
+
+            <h2 id="cakeMessage"></h2>
+
+        </div>
+
+        <div class="card hidden" id="wishCard">
+
+            <h2>💌 A Little Message For You</h2>
+
+            <p>
+                Dear Neha ❤️
+                <br><br>
+                May your life always be filled with happiness,
+                success, laughter and beautiful memories.
+                <br><br>
+                Keep smiling, keep shining and never stop
+                being the crazy person you are! 😂
+                <br><br>
+                More chaha-gappa ☕, more trips 🚗,
+                more bakchodi 🤣 and unlimited memories!
+                <br><br>
+                Stay the same pagal, mast and extra friend
+                forever! 😎❤️
+            </p>
+
+            <h2>Happy Birthday, Bestie! 🎂</h2>
+
+            <p>
+                From your partner in crime 😁❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <div class="footer">
+        Made with ❤️ specially for Neha
+        <br>
+        A little gift from your best friend 🎁
+    </div>
+
+</div>
+
+<script>
+
+function openGift() {
+    document.getElementById("welcome").classList.add("hidden");
+    document.getElementById("birthday").classList.remove("hidden");
+    celebrate();
+}
+
+function blowCandles() {
+
+    document.getElementById("candles").classList.add("blown");
+
+    document.getElementById("cakeMessage").innerHTML =
+        "Yay! Your wish is on its way! ✨❤️";
+
+    document.getElementById("blowButton").classList.add("hidden");
+
+    document.getElementById("cutButton").classList.remove("hidden");
+
+    celebrate();
+}
+
+function cutCake() {
+
+    document.getElementById("cakeArea").classList.add("cut");
+
+    document.getElementById("cakeMessage").innerHTML =
+        "Cake cutting time! 🎂 Happy Birthday Neha! ❤️";
+
+    document.getElementById("cutButton").classList.add("hidden");
+
+    document.getElementById("wishCard").classList.remove("hidden");
+
+    celebrate();
+
+    setTimeout(() => {
+        document.getElementById("wishCard").scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 500);
+}
+
+function celebrate() {
+
+    const colors = [
+        "#ff4f91",
+        "#ffd166",
+        "#a78bfa",
+        "#5eead4",
+        "#ffffff"
+    ];
+
+    for (let i = 0; i < 90; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        confetti.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        confetti.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        confetti.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 5500);
+    }
+}
+
+</script>
+
+</body>
+</html>
